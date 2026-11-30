@@ -36,25 +36,16 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 
 ## 🛠️ Tech Stack
 
-### Core Stack (Produção & Projetos Principais)
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,postgres,docker,linux,git,githubactions&perline=8&theme=dark" alt="Node.js, TypeScript, JavaScript, PostgreSQL, Docker, Linux, Git, GitHub Actions" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,postgres,docker,py,java,spring,linux,git,githubactions,aws,postman&perline=13&theme=dark" alt="Node.js, TypeScript, JavaScript, PostgreSQL, Docker, Python, Java, Spring, Linux, Git, GitHub Actions, AWS, Postman" />
 </p>
 
-`Node.js` · `TypeScript` · `JavaScript` · `PostgreSQL (transações & row lock)` · `Docker` · `Agentes de IA (LLMs, Tool Use, MCP, Zod)` · `AppSec & CI/CD`
-
-### Ecossistema & Bases Complementares
-<p>
-  <img src="https://skillicons.dev/icons?i=py,flask,sqlite,react,threejs&perline=8&theme=dark" alt="Python, Flask, SQLite, React, Three.js" />
-</p>
-
-`Python` · `Flask` · `SQLite` · `Socket.io` · `REST APIs & Webhooks` · `React` · `Three.js`
-
-### Em Aprofundamento
-<p>
-  <img src="https://img.shields.io/badge/Estudando-AWS%20(EC2%2C%20S3%2C%20Lambda%2C%20IAM)-7C3AED?style=flat-square&logo=amazonwebservices&logoColor=white&labelColor=130A26" alt="AWS" />
-  <img src="https://img.shields.io/badge/Estudando-Testes%20de%20API%20(Postman)-9333EA?style=flat-square&logo=postman&logoColor=white&labelColor=130A26" alt="Postman" />
-</p>
+| Camada | Tecnologias |
+|---|---|
+| **Core Backend & Dados** | `Node.js` · `TypeScript` · `JavaScript` · `PostgreSQL (transações & row lock)` · `Docker` · `REST APIs & Webhooks` |
+| **IA Aplicada & Segurança** | `LLMs (Anthropic & Gemini)` · `Tool Use & Zod` · `MCP` · `AI Red Team (OWASP)` · `GitHub Actions (CI/CD)` |
+| **Outras Bases & Ferramentas** | `Python` · `Flask` · `Java 21` · `Spring Boot` · `SQLite` · `Socket.io` · `Linux` · `React` |
+| **Em Aprofundamento** | `AWS (EC2, S3, Lambda, IAM)` · `Testes & Documentação de API (Postman)` |
 
 ---
 
@@ -72,7 +63,7 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 
 <p align="center">
   <a href="https://github.com/heitor1240/AgroShield"><img src="./assets/projects/agroshield.svg?v=4" width="48.8%" alt="AgroShield — Decisão agronômica com satélites da NASA e SMS 2G" /></a>
-  <a href="https://github.com/joaopedrolimadejesus95-beep/Nectar-Notes"><img src="./assets/projects/nectarnotes.svg?v=4" width="48.8%" alt="NectarNotes — Plataforma de música em Node.js e SQLite" /></a>
+  <a href="https://github.com/joaopedrolimadejesus95-beep/MentoraPrototipo"><img src="./assets/projects/mentora.svg?v=2" width="48.8%" alt="Mentora — API de hábitos e streak em Java 21 e Spring Boot" /></a>
 </p>
 
 <p align="center">
@@ -89,18 +80,21 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 
 | Projeto | O que faz | Stack | Link |
 |---|---|---|---|
+| **NectarNotes** | Plataforma temática de música com autenticação de sessão, playlists e pet virtual | `Node.js` · `SQLite` · `JS` | [Código](https://github.com/joaopedrolimadejesus95-beep/Nectar-Notes) · [Demo](https://nectar-notes-flax.vercel.app) |
 | **Genius IA** | Chatbot em Flask com Gemini API, detecção de intenção e análise de imagens | `Python` · `Flask` · `Gemini` | [Código](https://github.com/joaopedrolimadejesus95-beep/genius.ia) |
 | **ProjetoEnem** | Pipeline em Python que extrai e estrutura questões do ENEM a partir de PDFs oficiais | `Python` · `ETL` · `PDF` | [Código](https://github.com/joaopedrolimadejesus95-beep/ProjetoEnem) |
+| **Sistema Acadêmico Web** | Portais de aluno, professor e coordenação portados de Java console para web | `Java` · `JavaScript` | [Código](https://github.com/joaopedrolimadejesus95-beep/Sistema-Academico-WEB) · [Demo](https://sistema-academico-web.vercel.app) |
 | **Algoritmos JS** | Cifra de César e lógica com testes unitários no Node Test Runner | `JavaScript` · `Tests` | [Código](https://github.com/joaopedrolimadejesus95-beep/algoritmos-js) · [Demo](https://joaopedrolimadejesus95-beep.github.io/algoritmos-js/) |
 
 </details>
 
 ---
 
-## 🔥 GitHub Streak
+## 📊 Linguagens & GitHub Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=joaopedrolimadejesus95-beep&background=0B0618&border=581C87&stroke=581C87&ring=A855F7&fire=F472B6&currStreakNum=F3E8FF&sideNums=E2E8F0&currStreakLabel=C084FC&sideLabels=CBD5E1&dates=94A3B8&border_radius=12&locale=pt_BR" alt="GitHub Streak de João Pedro" />
+  <img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaopedrolimadejesus95-beep&layout=compact&langs_count=6&hide=html,css&hide_border=false&bg_color=0b0618&title_color=c084fc&text_color=e2e8f0&border_color=581c87&border_radius=12&locale=pt-br" alt="Linguagens mais usadas no GitHub" />
+  <img height="190" src="https://streak-stats.demolab.com/?user=joaopedrolimadejesus95-beep&background=0B0618&border=581C87&stroke=581C87&ring=A855F7&fire=F472B6&currStreakNum=F3E8FF&sideNums=E2E8F0&currStreakLabel=C084FC&sideLabels=CBD5E1&dates=94A3B8&border_radius=12&locale=pt_BR" alt="GitHub Streak de João Pedro" />
 </p>
 
 ---
