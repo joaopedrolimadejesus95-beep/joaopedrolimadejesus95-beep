@@ -21,10 +21,10 @@
 
 Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em Análise e Desenvolvimento de Sistemas. Construo sistemas **Backend (Node.js / TypeScript)** e **Agentes de IA** com foco em **isolamento multi-tenant, travas determinísticas e segurança no banco de dados**.
 
+- **Atualmente:** Estagiário em **Engenharia de Software e Produto na [TRAG](https://trag.agr.br/)** (remoto — desenvolvendo e mantendo soluções com **Node.js, Python e AWS**, correções, testes e documentação junto ao time).
 - **Em produção & incubadora:** criador do [**Vendly**](https://github.com/joaopedrolimadejesus95-beep/vendly), **SaaS multi-tenant em Node.js / PostgreSQL** validado em piloto real e em avaliação no **Hotel Tecnológico da UTFPR**.
 - **Agentes & AppSec:** criador do [**AI Office Studio**](https://github.com/joaopedrolimadejesus95-beep/escritorio-de-agentes), [**ATLAS**](https://github.com/joaopedrolimadejesus95-beep/Atlas) e [**CommitGuard**](https://github.com/joaopedrolimadejesus95-beep/Commit-Guard), aplicando **orquestração em DAG, Zod, MCP, AI Red Team (Ground Truth SQL) e CI/CD**.
-- **Hackathons:** co-criador do [**AgroShield**](https://github.com/heitor1240/AgroShield) no **NASA Space Apps Challenge 2026** (**backend Node.js / TypeScript**, travas determinísticas da EMBRAPA e **gateway SMS 2G offline**).
-- **Objetivo:** buscando **estágio ou posição júnior em Backend (Node.js / TypeScript) & IA Aplicada** (remoto ou presencial).
+- **Full-Stack & Hackathons:** co-desenvolvedor do [**Integra360**](https://github.com/heitor1240/integra360) (**NestJS 11, React 19, Prisma e PostgreSQL 16** com RBAC e Google/Meta Ads) e co-criador do [**AgroShield**](https://github.com/heitor1240/AgroShield) no **NASA Space Apps Challenge 2026** (**backend Node.js / TypeScript**, travas determinísticas da EMBRAPA e **gateway SMS 2G offline**).
 
 <br/>
 
@@ -42,10 +42,10 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 
 | Camada | Tecnologias |
 |---|---|
-| **Core Backend & Dados** | `Node.js` · `TypeScript` · `JavaScript` · `PostgreSQL (transações & row lock)` · `Docker` · `REST APIs & Webhooks` |
+| **Core Backend & Dados** | `Node.js` · `TypeScript` · `Python` · `PostgreSQL (transações, Prisma & row lock)` · `Docker` · `REST APIs & Webhooks` |
 | **IA Aplicada & Segurança** | `LLMs (Anthropic & Gemini)` · `Tool Use & Zod` · `MCP` · `AI Red Team (OWASP)` · `GitHub Actions (CI/CD)` |
-| **Outras Bases & Ferramentas** | `Python` · `Flask` · `Java 21` · `Spring Boot` · `SQLite` · `Socket.io` · `Linux` · `React` |
-| **Em Aprofundamento** | `AWS (EC2, S3, Lambda, IAM)` · `Testes & Documentação de API (Postman)` |
+| **Outras Bases & Ferramentas** | `AWS` · `NestJS 11` · `Flask` · `Java 21` · `Spring Boot` · `SQLite` · `Socket.io` · `Linux` · `React 19` |
+| **Prática Contínua** | `Engenharia de Software & Produto` · `Testes Automatizados` · `Documentação Técnica & UML` · `Postman` |
 
 ---
 
@@ -80,6 +80,7 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 
 | Projeto | O que faz | Stack | Link |
 |---|---|---|---|
+| **Integra360 (Agência GV360)** | Plataforma full-stack de gestão operacional e mídia paga (`UC01–UC10`), RBAC, OAuth 2.0, Google Ads & Meta Graph API e UML completa | `NestJS 11` · `React 19` · `Prisma` · `PostgreSQL 16` | [Código](https://github.com/heitor1240/integra360) |
 | **NectarNotes** | Plataforma temática de música com autenticação de sessão, playlists e pet virtual | `Node.js` · `SQLite` · `JS` | [Código](https://github.com/joaopedrolimadejesus95-beep/Nectar-Notes) · [Demo](https://nectar-notes-flax.vercel.app) |
 | **Genius IA** | Chatbot em Flask com Gemini API, detecção de intenção e análise de imagens | `Python` · `Flask` · `Gemini` | [Código](https://github.com/joaopedrolimadejesus95-beep/genius.ia) |
 | **ProjetoEnem** | Pipeline em Python que extrai e estrutura questões do ENEM a partir de PDFs oficiais | `Python` · `ETL` · `PDF` | [Código](https://github.com/joaopedrolimadejesus95-beep/ProjetoEnem) |
