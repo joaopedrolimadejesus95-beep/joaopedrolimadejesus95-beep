@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="./assets/hero-banner.svg?v=3" width="100%" alt="Banner João Pedro Lima — Backend & IA" />
+  <img src="./assets/hero-banner.svg?v=4" width="100%" alt="Banner João Pedro Lima — Engenharia de Software & Produto na TRAG" />
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/UTFPR-Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-7C3AED?style=flat-square&labelColor=130A26" alt="UTFPR" />
-  <img src="https://img.shields.io/badge/Foco-Backend%20Node.js%20%26%20IA-9333EA?style=flat-square&labelColor=130A26" alt="Foco" />
-  <img src="https://img.shields.io/badge/Mindset-Code%20%E2%80%A2%20Build%20%E2%80%A2%20Secure-A855F7?style=flat-square&labelColor=130A26" alt="Mindset" />
+  <img src="https://img.shields.io/badge/TRAG-Eng.%20de%20Software%20%26%20Produto-7C3AED?style=flat-square&labelColor=130A26" alt="TRAG" />
+  <img src="https://img.shields.io/badge/UTFPR-Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o-9333EA?style=flat-square&labelColor=130A26" alt="UTFPR" />
+  <img src="https://img.shields.io/badge/Stack-Node.js%20%E2%80%A2%20Python%20%E2%80%A2%20AWS-A855F7?style=flat-square&labelColor=130A26" alt="Stack" />
 </p>
 
 <p align="center">
@@ -63,7 +63,7 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 
 <p align="center">
   <a href="https://github.com/heitor1240/AgroShield"><img src="./assets/projects/agroshield.svg?v=4" width="48.8%" alt="AgroShield — Decisão agronômica com satélites da NASA e SMS 2G" /></a>
-  <a href="https://github.com/joaopedrolimadejesus95-beep/MentoraPrototipo"><img src="./assets/projects/mentora.svg?v=2" width="48.8%" alt="Mentora — API de hábitos e streak em Java 21 e Spring Boot" /></a>
+  <a href="https://github.com/heitor1240/integra360"><img src="./assets/projects/integra360.svg?v=1" width="48.8%" alt="Integra360 — Plataforma Full-Stack para Agência GV360" /></a>
 </p>
 
 <p align="center">
@@ -80,7 +80,7 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 
 | Projeto | O que faz | Stack | Link |
 |---|---|---|---|
-| **Integra360 (Agência GV360)** | Plataforma full-stack de gestão operacional e mídia paga (`UC01–UC10`), RBAC, OAuth 2.0, Google Ads & Meta Graph API e UML completa | `NestJS 11` · `React 19` · `Prisma` · `PostgreSQL 16` | [Código](https://github.com/heitor1240/integra360) |
+| **Mentora** | API de hábitos e estudos com cálculo de streak e XP (`Controller → Service → DAO` via JDBC) | `Java 21` · `Spring Boot` · `PostgreSQL` | [Código](https://github.com/joaopedrolimadejesus95-beep/MentoraPrototipo) |
 | **NectarNotes** | Plataforma temática de música com autenticação de sessão, playlists e pet virtual | `Node.js` · `SQLite` · `JS` | [Código](https://github.com/joaopedrolimadejesus95-beep/Nectar-Notes) · [Demo](https://nectar-notes-flax.vercel.app) |
 | **Genius IA** | Chatbot em Flask com Gemini API, detecção de intenção e análise de imagens | `Python` · `Flask` · `Gemini` | [Código](https://github.com/joaopedrolimadejesus95-beep/genius.ia) |
 | **ProjetoEnem** | Pipeline em Python que extrai e estrutura questões do ENEM a partir de PDFs oficiais | `Python` · `ETL` · `PDF` | [Código](https://github.com/joaopedrolimadejesus95-beep/ProjetoEnem) |
