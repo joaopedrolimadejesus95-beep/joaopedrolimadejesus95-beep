@@ -19,12 +19,13 @@
 
 ## ✦ Sobre mim
 
-Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em Análise e Desenvolvimento de Sistemas. Construo sistemas **Backend (Node.js / TypeScript)** e **Agentes de IA** com foco em **isolamento multi-tenant, travas determinísticas e segurança no banco de dados**.
+Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em Análise e Desenvolvimento de Sistemas. Foco em **Backend (Node.js, TypeScript e Python)** e **IA aplicada com confiabilidade** — usando regras determinísticas, validação em código e testes automatizados.
 
-- **Atualmente:** Estagiário em **Engenharia de Software e Produto na [TRAG](https://trag.agr.br/)** (remoto — desenvolvendo e mantendo soluções com **Node.js, Python e AWS**, correções, testes e documentação junto ao time).
-- **Em produção & incubadora:** criador do [**Vendly**](https://github.com/joaopedrolimadejesus95-beep/vendly), **SaaS multi-tenant em Node.js / PostgreSQL** validado em piloto real e em avaliação no **Hotel Tecnológico da UTFPR**.
-- **Agentes & AppSec:** criador do [**AI Office Studio**](https://github.com/joaopedrolimadejesus95-beep/escritorio-de-agentes), [**ATLAS**](https://github.com/joaopedrolimadejesus95-beep/Atlas) e [**CommitGuard**](https://github.com/joaopedrolimadejesus95-beep/Commit-Guard), aplicando **orquestração em DAG, Zod, MCP, AI Red Team (Ground Truth SQL) e CI/CD**.
-- **Full-Stack & Hackathons:** co-desenvolvedor do [**Integra360**](https://github.com/heitor1240/integra360) (**NestJS 11, React 19, Prisma e PostgreSQL 16** com RBAC e Google/Meta Ads) e co-criador do [**AgroShield**](https://github.com/heitor1240/AgroShield) no **NASA Space Apps Challenge 2026** (**backend Node.js / TypeScript**, travas determinísticas da EMBRAPA e **gateway SMS 2G offline**).
+- **Atualmente:** Estagiário em **Engenharia de Software e Produto na [TRAG](https://trag.agr.br/)** (remoto — **Node.js, Python e AWS**).
+- **Vendly:** Criador do [**Vendly**](https://github.com/joaopedrolimadejesus95-beep/vendly), sistema multi-empresa de atendimento via WhatsApp com IA e gestão de mesas em **Node.js e PostgreSQL**, validado em piloto real e em avaliação no **Hotel Tecnológico da UTFPR**.
+- **Agrotech & Hackathons:** Co-criador do [**AgroShield**](https://github.com/heitor1240/AgroShield) (**NASA Space Apps Challenge 2026**) — backend em Node.js/TypeScript, travas determinísticas da EMBRAPA e gateway **SMS 2G offline** (selecionado para exposição com a UTFPR no **AgroShow**).
+- **Segurança & Qualidade:** Criador do [**ATLAS**](https://github.com/joaopedrolimadejesus95-beep/Atlas) (Red Team automatizado com verificação direta no PostgreSQL) e do [**CommitGuard**](https://github.com/joaopedrolimadejesus95-beep/Commit-Guard) (CLI & GitHub Action de revisão de segurança com Gemini).
+- **Comunidade:** Desenvolvedor Web voluntário do [**Leo Clube Alpha Campo Mourão**](https://github.com/joaopedrolimadejesus95-beep/LEO---ALPHA-CM) e do **Distrito LD-6** (Lions Clubs International), onde também atuei na diretoria (presidência e tesouraria).
 
 <br/>
 
@@ -37,23 +38,23 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,postgres,docker,py,java,spring,linux,git,githubactions,aws,postman&perline=13&theme=dark" alt="Node.js, TypeScript, JavaScript, PostgreSQL, Docker, Python, Java, Spring, Linux, Git, GitHub Actions, AWS, Postman" />
+  <img src="https://skillicons.dev/icons?i=nodejs,ts,js,py,postgres,aws,docker,linux,git,githubactions,nestjs,react,postman&perline=13&theme=dark" alt="Node.js, TypeScript, JavaScript, Python, PostgreSQL, AWS, Docker, Linux, Git, GitHub Actions, NestJS, React, Postman" />
 </p>
 
 | Camada | Tecnologias |
 |---|---|
-| **Core Backend & Dados** | `Node.js` · `TypeScript` · `Python` · `PostgreSQL (transações, Prisma & row lock)` · `Docker` · `REST APIs & Webhooks` |
-| **IA Aplicada & Segurança** | `LLMs (Anthropic & Gemini)` · `Tool Use & Zod` · `MCP` · `AI Red Team (OWASP)` · `GitHub Actions (CI/CD)` |
-| **Outras Bases & Ferramentas** | `AWS` · `NestJS 11` · `Flask` · `Java 21` · `Spring Boot` · `SQLite` · `Socket.io` · `Linux` · `React 19` |
-| **Prática Contínua** | `Engenharia de Software & Produto` · `Testes Automatizados` · `Documentação Técnica & UML` · `Postman` |
+| **Backend & Dados** | `Node.js` · `TypeScript` · `Python` · `PostgreSQL (transações, Prisma & row lock)` · `APIs REST & Webhooks` |
+| **Cloud & DevOps** | `AWS` · `Docker` · `Linux` · `GitHub Actions (CI/CD)` · `Deploy em VPS` |
+| **IA Aplicada & AppSec** | `APIs Anthropic & Gemini` · `Tool Use & JSON Estruturado` · `MCP` · `AI Red Team (OWASP)` |
+| **Web & Outras Bases** | `NestJS` · `React` · `HTML / CSS` · `Testes Automatizados` |
 
 ---
 
 ## 📁 Projetos em Destaque
 
 <p align="center">
-  <a href="https://github.com/joaopedrolimadejesus95-beep/vendly"><img src="./assets/projects/vendly.svg?v=4" width="48.8%" alt="Vendly — SaaS de IA no WhatsApp para restaurantes" /></a>
-  <a href="https://github.com/joaopedrolimadejesus95-beep/escritorio-de-agentes"><img src="./assets/projects/ai-office.svg?v=4" width="48.8%" alt="AI Office Studio — Escritório 3D multiagente em DAG" /></a>
+  <a href="https://github.com/joaopedrolimadejesus95-beep/vendly"><img src="./assets/projects/vendly.svg?v=4" width="48.8%" alt="Vendly — Atendimento com IA no WhatsApp e gestão de mesas para restaurantes" /></a>
+  <a href="https://github.com/heitor1240/AgroShield"><img src="./assets/projects/agroshield.svg?v=4" width="48.8%" alt="AgroShield — Decisão agronômica com satélites da NASA e SMS 2G" /></a>
 </p>
 
 <p align="center">
@@ -62,32 +63,12 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 </p>
 
 <p align="center">
-  <a href="https://github.com/heitor1240/AgroShield"><img src="./assets/projects/agroshield.svg?v=4" width="48.8%" alt="AgroShield — Decisão agronômica com satélites da NASA e SMS 2G" /></a>
-  <a href="https://github.com/heitor1240/integra360"><img src="./assets/projects/integra360.svg?v=1" width="48.8%" alt="Integra360 — Plataforma Full-Stack para Agência GV360" /></a>
-</p>
-
-<p align="center">
-  <strong>Demos ao vivo:</strong>
-  <a href="https://joaopedrolimadejesus95-beep.github.io/vendly/">Vendly Site</a> ·
-  <a href="https://escritorio-de-agentes-ten.vercel.app">AI Office Studio</a> ·
+  <strong>Links ao vivo:</strong>
+  <a href="https://meuvendly.com.br">Vendly</a> ·
   <a href="https://joaopedrolimadejesus95-beep.github.io/atlas-painel.html">ATLAS Painel</a> ·
-  <a href="https://nectar-notes-flax.vercel.app">NectarNotes</a>
+  <a href="https://github.com/heitor1240/integra360">Integra360 (UTFPR / GV360)</a> ·
+  <a href="https://github.com/joaopedrolimadejesus95-beep/LEO---ALPHA-CM">Leo Clube Alpha CM</a>
 </p>
-
-<details>
-  <summary><strong>📂 Ver outros projetos e destaques técnicos</strong></summary>
-  <br/>
-
-| Projeto | O que faz | Stack | Link |
-|---|---|---|---|
-| **Mentora** | API de hábitos e estudos com cálculo de streak e XP (`Controller → Service → DAO` via JDBC) | `Java 21` · `Spring Boot` · `PostgreSQL` | [Código](https://github.com/joaopedrolimadejesus95-beep/MentoraPrototipo) |
-| **NectarNotes** | Plataforma temática de música com autenticação de sessão, playlists e pet virtual | `Node.js` · `SQLite` · `JS` | [Código](https://github.com/joaopedrolimadejesus95-beep/Nectar-Notes) · [Demo](https://nectar-notes-flax.vercel.app) |
-| **Genius IA** | Chatbot em Flask com Gemini API, detecção de intenção e análise de imagens | `Python` · `Flask` · `Gemini` | [Código](https://github.com/joaopedrolimadejesus95-beep/genius.ia) |
-| **ProjetoEnem** | Pipeline em Python que extrai e estrutura questões do ENEM a partir de PDFs oficiais | `Python` · `ETL` · `PDF` | [Código](https://github.com/joaopedrolimadejesus95-beep/ProjetoEnem) |
-| **Sistema Acadêmico Web** | Portais de aluno, professor e coordenação portados de Java console para web | `Java` · `JavaScript` | [Código](https://github.com/joaopedrolimadejesus95-beep/Sistema-Academico-WEB) · [Demo](https://sistema-academico-web.vercel.app) |
-| **Algoritmos JS** | Cifra de César e lógica com testes unitários no Node Test Runner | `JavaScript` · `Tests` | [Código](https://github.com/joaopedrolimadejesus95-beep/algoritmos-js) · [Demo](https://joaopedrolimadejesus95-beep.github.io/algoritmos-js/) |
-
-</details>
 
 ---
 
@@ -103,14 +84,14 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 ## 🏆 Eventos & Certificações
 
 - **NASA Space Apps Challenge 2026 (*Field Shift*):** Co-criador do **AgroShield** — backend, travas determinísticas da EMBRAPA e gateway SMS 2G offline.
-- **Ideathon Sebrae 2025:** Líder de equipe em solução inteligente de reciclagem gamificada.
-- **NASA Space Apps Challenge 2024:** Software educacional de prevenção a incêndios e resolução de desafios globais.
-- **Certificações recentes:** Anthropic *Claude Academy: Intro to MCP* (nov/2026) · DIO *Bootcamp AWS - Cibersegurança* & *Engenharia de Prompts* (nov/2026) · Google Cloud *Capacita+ Construa com Gemini* (set/2026) · Tera *Digital Product Week* (out/2026).
+- **Ideathon Sebrae 2025:** Líder de equipe em solução de reciclagem gamificada.
+- **NASA Space Apps Challenge 2024:** Software educacional de prevenção a incêndios.
+- **Certificações:** Anthropic *Claude Academy: Intro to Model Context Protocol* (nov/2026) · AWS *Amazon CloudFront — Troubleshooting* (nov/2026) · Google Cloud *Capacita+ Construa com Gemini* (set/2026) · Tera *Digital Product Week* (out/2026).
 
 ---
 
 <div align="center">
-  <p>🌙 Feito sob a lua de sakura · aberto a novas conexões e oportunidades</p>
+  <p>🌙 Feito sob a lua de sakura · aberto a novas conexões e troca técnica</p>
   <a href="https://joaopedrolimadejesus95-beep.github.io"><img src="https://img.shields.io/badge/Portf%C3%B3lio-Visitar-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" /></a>
   <a href="https://www.linkedin.com/in/jo%C3%A3o-pedro-lima-de-jesus-jpldj"><img src="https://img.shields.io/badge/LinkedIn-Conectar-9333EA?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:joaopedrolimajpldj@gmail.com"><img src="https://img.shields.io/badge/E--mail-Enviar-EC4899?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
