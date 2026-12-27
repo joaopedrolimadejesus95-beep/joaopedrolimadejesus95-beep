@@ -25,7 +25,7 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
 - **Vendly:** Criador do [**Vendly**](https://github.com/joaopedrolimadejesus95-beep/vendly), sistema multi-empresa de atendimento via WhatsApp com IA e gestão de mesas em **Node.js e PostgreSQL**, validado em piloto real e em avaliação no **Hotel Tecnológico da UTFPR**.
 - **Agrotech & Hackathons:** Co-criador do [**AgroShield**](https://github.com/heitor1240/AgroShield) (**NASA Space Apps Challenge 2026**) — backend em Node.js/TypeScript, travas determinísticas da EMBRAPA e gateway **SMS 2G offline** (selecionado para exposição com a UTFPR no **AgroShow**).
 - **Segurança & Qualidade:** Criador do [**ATLAS**](https://github.com/joaopedrolimadejesus95-beep/Atlas) (Red Team automatizado com verificação direta no PostgreSQL) e do [**CommitGuard**](https://github.com/joaopedrolimadejesus95-beep/Commit-Guard) (CLI & GitHub Action de revisão de segurança com Gemini).
-- **Comunidade:** Desenvolvedor Web voluntário do [**Leo Clube Alpha Campo Mourão**](https://github.com/joaopedrolimadejesus95-beep/LEO---ALPHA-CM) e do **Distrito LD-6** (Lions Clubs International), onde também atuei na diretoria (presidência e tesouraria).
+- **Comunidade:** Desenvolvedor Web voluntário do [**Leo Clube Alpha Campo Mourão**](https://leo-alpha-cm.vercel.app/) e do **Distrito LD-6** (Lions Clubs International), onde também atuei na diretoria (presidência e tesouraria).
 
 <br/>
 
