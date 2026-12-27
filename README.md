@@ -67,7 +67,7 @@ Estudante de **Ciência da Computação na UTFPR** (Campo Mourão) e técnico em
   <a href="https://meuvendly.com.br">Vendly</a> ·
   <a href="https://joaopedrolimadejesus95-beep.github.io/atlas-painel.html">ATLAS Painel</a> ·
   <a href="https://github.com/heitor1240/integra360">Integra360 (UTFPR / GV360)</a> ·
-  <a href="https://github.com/joaopedrolimadejesus95-beep/LEO---ALPHA-CM">Leo Clube Alpha CM</a>
+  <a href="https://leo-alpha-cm.vercel.app/">Leo Clube Alpha CM</a>
 </p>
 
 ---
